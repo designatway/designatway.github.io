@@ -1,0 +1,68 @@
+
+
+footer[_ngcontent-ng-c3974288833] { background-color: rgb(31, 31, 31); color: rgb(255, 255, 255); padding-top: 56px; padding-bottom: 27px; margin-top: 100px; }
+
+footer[_ngcontent-ng-c3974288833] .ft-con[_ngcontent-ng-c3974288833] { max-width: 1080px; width: 100%; margin: 0px auto; }
+
+footer[_ngcontent-ng-c3974288833] p[_ngcontent-ng-c3974288833] { font-size: 12px; color: rgb(255, 255, 255); font-family: Montserrat-Regular; font-weight: 400; margin: 73px 0px 0px; }
+
+footer[_ngcontent-ng-c3974288833] p[_ngcontent-ng-c3974288833] a[_ngcontent-ng-c3974288833] { color: rgb(40, 182, 227); text-decoration: underline; }
+
+.show-logo[_ngcontent-ng-c3974288833] { padding-top: 35px; }
+
+.show-logo[_ngcontent-ng-c3974288833] p[_ngcontent-ng-c3974288833] { margin-top: 35px !important; }
+
+.mt39[_ngcontent-ng-c3974288833] { margin-top: 39px !important; }
+
+.ft-col[_ngcontent-ng-c3974288833] { width: 25%; float: left; }
+
+.ft-col[_ngcontent-ng-c3974288833] ul[_ngcontent-ng-c3974288833] { margin: 0px; padding: 0px; list-style: none; }
+
+.ft-col[_ngcontent-ng-c3974288833] ul[_ngcontent-ng-c3974288833] li[_ngcontent-ng-c3974288833] { margin-bottom: 17px; }
+
+.ft-col[_ngcontent-ng-c3974288833] .mb34[_ngcontent-ng-c3974288833] { margin-bottom: 34px; }
+
+.ft-col[_ngcontent-ng-c3974288833] .mt34[_ngcontent-ng-c3974288833] { margin-top: 34px; }
+
+.ft-col[_ngcontent-ng-c3974288833] h4[_ngcontent-ng-c3974288833], .ft-col[_ngcontent-ng-c3974288833] .h44[_ngcontent-ng-c3974288833] { font-size: 18px; font-family: Montserrat-Bold; font-weight: 400; margin: 0px 0px 24px; }
+
+.mb0[_ngcontent-ng-c3974288833] { margin-bottom: 0px !important; }
+
+.ft-col[_ngcontent-ng-c3974288833] a[_ngcontent-ng-c3974288833] { font-size: 12px; color: rgb(255, 255, 255); font-family: Montserrat-Regular; font-weight: 400; display: block; text-decoration: none; cursor: pointer; }
+
+.ft-col[_ngcontent-ng-c3974288833] a[_ngcontent-ng-c3974288833]:hover { color: rgb(255, 255, 255); }
+
+.ft-col[_ngcontent-ng-c3974288833] .scicons[_ngcontent-ng-c3974288833] { margin-right: 25px; text-decoration: none; display: inline-block; }
+
+.pointer[_ngcontent-ng-c3974288833] { cursor: pointer; }
+
+.desktop-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 0px !important; }
+
+.mobile-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 100px !important; }
+
+@media (max-width: 1024px) {
+  footer[_ngcontent-ng-c3974288833] .ft-con[_ngcontent-ng-c3974288833] { margin: 0px 100px; width: auto; }
+  .ft-col[_ngcontent-ng-c3974288833] { width: 33.33%; min-height: 400px; padding: 0px 10px; }
+  .ft-col.nominheight[_ngcontent-ng-c3974288833] { min-height: auto; }
+  .ft-col[_ngcontent-ng-c3974288833] .scicons[_ngcontent-ng-c3974288833] { display: inline-block; margin-bottom: 25px; margin-right: 20px; }
+  .no-tab-minh[_ngcontent-ng-c3974288833] { min-height: unset !important; }
+  footer[_ngcontent-ng-c3974288833] .insp[_ngcontent-ng-c3974288833] { display: block !important; margin-bottom: 10px !important; }
+  .desktop-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 0px !important; }
+  .mobile-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 100px !important; }
+}
+
+@media (max-width: 767px) {
+  footer[_ngcontent-ng-c3974288833] .ft-con[_ngcontent-ng-c3974288833] { margin: 0px 2.5%; }
+  .ft-col[_ngcontent-ng-c3974288833] { width: 50%; padding: 0px 10px; min-height: 600px; }
+  .ft-col.nominheight[_ngcontent-ng-c3974288833] { min-height: auto; }
+  .ft-col.mob-minh[_ngcontent-ng-c3974288833] { min-height: 230px; }
+  .ft-col[_ngcontent-ng-c3974288833] h4[_ngcontent-ng-c3974288833], .ft-col[_ngcontent-ng-c3974288833] .h44[_ngcontent-ng-c3974288833] { font-size: 16px; white-space: nowrap; }
+  .ft-col.mobwdfull[_ngcontent-ng-c3974288833] { width: 100%; }
+  .ft-col[_ngcontent-ng-c3974288833] .scicons[_ngcontent-ng-c3974288833] { width: 60px; margin-bottom: 25px; margin-right: 0px; }
+  .exspace[_ngcontent-ng-c3974288833] { margin-bottom: 60px; }
+  footer[_ngcontent-ng-c3974288833] .insuptitle[_ngcontent-ng-c3974288833] { margin-top: 25px !important; margin-bottom: 15px !important; }
+  .desktop-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 100px !important; }
+  .mobile-margin-top-0[_ngcontent-ng-c3974288833] { margin-top: 0px !important; }
+}
+
+.marginApp[_ngcontent-ng-c3974288833] { margin-left: -3px; }
